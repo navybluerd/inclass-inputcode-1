@@ -1,0 +1,24 @@
+1. What does each function from the Scanner class do?
+
+- next: Keeps the code moving by jumping onto the next section of code that it needs to execute
+- nextLine: To not have all the print functions come at once, by creating space and jumping from line to line
+- nextByte: Picking a byte that is applicable and moving onto the next line in the scan
+- nextInt: Taking in an integer and moving onto the next line
+- nextBoolean: Taking in a true or false value
+- nextFloat: Taking in a float
+- nextDouble: Taking in a double
+- nextShort: Taking in a short number
+- nextLong: Taking in a long number
+ 
+2. Think about a use-case for the following functions:
+
+You may enter the use-case after colon or on the next line. Explain why the use-case works.
+
+a. nextInt: taking in a single integer value without reading the \n line and specifically setting an integer 
+b. nextLine: This is different as it does read the next input with the line separator
+c. nextDouble: This takes in a double from the users input
+d. nextLong: Takes in a long from the users input similar to nextInto or nextLine
+
+3. In your own words, why do you think Scanner offers so many different methods to get the input from the user?
+
+-A scanner can check for multiple different sources of input so it can collect as much information as it can. There's no real need to have a scanner that doesn't take in multiple types of variables as all the values are kept separately. 
